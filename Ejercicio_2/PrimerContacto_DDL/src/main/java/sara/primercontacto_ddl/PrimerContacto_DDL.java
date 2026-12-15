@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 package sara.primercontacto_ddl;
@@ -53,5 +54,21 @@ public class PrimerContacto_DDL {
         } catch (ClassNotFoundException ex) {
           ex.printStackTrace();
         }
+=======
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package sara.primercontacto_ddl;
+
+/**
+ *
+ * @author saram.jarqui
+ */
+public class PrimerContacto_DDL {
+
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+>>>>>>> 1c37eba092897d7395b28d24307801a23bf01b61
     }
 }
